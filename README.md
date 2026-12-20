@@ -1,4 +1,4 @@
 
-React.js, Web, Full-stack
+ReactJS, Web, Full-stack
 
 Development, Design
